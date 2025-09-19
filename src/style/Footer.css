@@ -1,0 +1,79 @@
+.zigzag-top,
+.zigzag-bottom {
+  width: 100%;
+  height: 50px;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.zigzag-top svg {
+  display: block;
+  /* transform: rotate(180deg); */
+}
+.footer-design>div,
+.footer {
+    background-color: transparent;
+    color: black;
+    margin: 0%;
+    padding: 0%;
+}
+
+.quick-link>a {
+    text-decoration: none;
+    color: black;
+    font-size: large;
+    font-weight: 500;
+}
+
+.quick-link>a:hover {
+    color: rgb(51, 49, 49);
+    text-decoration: underline;
+}
+
+.contact>p {
+    font-size: large;
+}
+
+.mylink {
+    text-decoration: solid;
+    color: black;
+    font-size: medium;
+}
+
+.footer>p {
+    display: flex;
+    justify-content: end;
+    padding: 0;
+}
+
+.footer>a {
+    display: flex;
+    justify-content: start;
+    padding: 1;
+}
+
+.footer-wave-top {
+    transform: rotate(180deg);
+}
+
+@media (max-width: 500px) {
+
+    .footer>p,
+    .footer>a {
+        justify-content: center;
+    }
+
+    .contact {
+        margin: 0 50px;
+    }
+
+    .contact>p,
+    .contact>h3 {
+        font-size: medium;
+    }
+
+    .contact>h3 {
+        font-weight: 900;
+    }
+}

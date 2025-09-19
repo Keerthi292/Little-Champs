@@ -1,0 +1,154 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.spacer {
+  height: 110px;
+}
+
+
+/* herosection */
+.hero,
+.himg {
+  height: 83vh;
+}
+
+.info {
+  display: none;
+}
+
+.hero-lg{
+  display: flex;
+}
+
+@keyframes smoothSlide {
+  0% {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+
+  50% {
+    transform: translateX(15px);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes shake {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-5px);
+  }
+
+  50% {
+    transform: translateX(5px);
+  }
+
+  75% {
+    transform: translateX(-5px);
+  }
+}
+
+.content {
+  margin-left: 320px;
+  margin-top: 300px;
+}
+
+.content1 {
+  width: 540px;
+  margin-left: 150px;
+  margin-top: 150px;
+  height: 280px;
+  color: black;
+}
+
+.body {
+  color: white;
+}
+
+.tail {
+  color: rgb(238, 238, 235);
+}
+
+
+/* Apply smooth motion effect when the slide is active */
+.carousel-item.active {
+  animation: smoothSlide 1s ease-in-out;
+}
+
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-animation {
+  animation: spin 10s linear infinite;
+}
+
+@keyframes stop {
+  0% {
+    transform: rotate(360deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.stop-animation {
+  animation: stop 10s linear infinite;
+}
+
+/* for small screens */
+@media (max-width: 500px) {
+
+  /* spacer */
+  .spacer {
+    height: 100px;
+  }
+
+  /* hero section */
+  .hero,
+  .himg {
+    height: 35vh;
+  }
+
+  .info {
+    display: block;
+  }
+  .hero-lg{
+    display: none;
+  }
+
+}
+
+@media (max-width: 360px) {
+  .about-bgimg {
+    height: 200px;
+    width: 200px;
+  }
+
+  .about-inner {
+    display: none;
+  }
+}

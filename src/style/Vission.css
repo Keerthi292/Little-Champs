@@ -1,0 +1,46 @@
+.zigzag-vsn{
+    padding: 0;
+    margin: 0;
+}
+.vission-body{
+    background: rgb(242,236,242);
+    background: linear-gradient(180deg, rgb(230, 218, 230) 20%, rgba(16,192,188,1) 49%, rgb(203, 132, 211) 100%);
+}
+.vsn-title{
+    font-size: 45px;
+    padding-bottom: 10px;
+}
+.vsn-img{
+    height: 200px;
+    border-radius: 40px;
+}
+.vsn-body{
+    width: 80%;
+    padding:20px 10px;
+    font-size: 17px;
+    font-weight: 500;
+}
+@media (max-width: 500px) {
+    .zigzag-vsn > svg{
+        height: 30px;
+        width: 100%;
+    }
+    .vsn-title > span{
+        display: none;
+    }
+    .vsn-title{
+        font-size: 25px;
+    }
+    .vsn-img{
+        height: 150px;
+        width: 250px;
+        border-radius: 40px;
+    }
+    .vsn-body{
+        width: 80%;
+        padding:20px 10px;
+        font-size: 15px;
+        font-weight: 500;
+        text-align: center;
+    }
+}

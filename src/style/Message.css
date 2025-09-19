@@ -1,0 +1,47 @@
+.msg-body{
+    margin: 0;
+    margin-bottom: 40px;
+}
+.message
+{
+    background-color: rgb(245, 195, 111);
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 500;
+}
+.msg-title{
+    color: rgb(69, 165, 4);
+    font-size: 50px;
+    padding-bottom: 30px;
+}
+.principal-pic{
+    border-radius: 20px;
+    height: 495px;
+}
+.msg-content{
+    width: 90%;
+    height: 80%;
+    border-radius: 25px;
+}
+@media (max-width: 500px) {
+    .msg-title{
+        font-size: 25px;
+    }
+    .msg-title > span{
+        display: none;
+    }
+    .principal-pic{
+        height: 300px;
+        width: 250px;
+    }
+    .msg-content{
+        width: 70%;
+        padding:10px 0;
+    }
+    .msg-content > div{
+        height: 250px;
+        overflow-x: auto;
+        font-size: 15px;
+        font-weight: 400;
+    }
+}

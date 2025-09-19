@@ -1,0 +1,78 @@
+/* about */
+.about-bgimg {
+    height: 337px;
+    width: 337px;
+    border-radius: 50%;
+    background-image: url("/src/assets/about_outer.png");
+    background-size: contain;
+}
+
+.abt-title {
+    width: 43%;
+}
+
+.aboutimg {
+    height: 50vh;
+}
+
+.about-inner {
+   height: 235px;
+   width: 100%;
+}
+
+#About {
+    background: rgb(242,236,242);
+    background: linear-gradient(180deg, rgb(230, 216, 230) 26%, rgba(16,192,188,1) 59%, rgb(203, 132, 211) 100%);
+}
+
+.abt-txt {
+    font-size: larger;
+}
+
+.small {
+    display: none;
+}
+
+.zigzag-about{
+    padding: 0;
+    margin: 0;
+}
+
+@media (max-width: 500px) {
+
+    /* about */
+    .abt-title {
+        width: 80%;
+    }
+
+    .about-bgimg {
+        height: 250px;
+        width: 250px;
+    }
+
+    .about-inner {
+        height: 159px;
+        width: 200px;
+    }
+
+    .about-bgimg-container {
+        width: 80%;
+        margin: 0 30%;
+    }
+
+    .abt-txt {
+        font-size: medium;
+    }
+
+    .small {
+        display: block;
+    }
+
+    .large {
+        display: none;
+    }
+    .zigzag-about > svg{
+        height: 20px;
+        width:100%;
+    }
+}

@@ -1,0 +1,15 @@
+step 1: git pull
+    git pull origin main
+
+// After modification 
+step 2: git add
+    git add <modified files path> 
+
+    note : use git status for check what are the modified files
+
+step 3: git commit
+    git commit -m "description" 
+
+step 4: git push
+    note : use git pull before push
+    git push origin main

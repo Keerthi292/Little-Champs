@@ -1,0 +1,89 @@
+ /*Academics section */
+ .Academics{
+    width: 45%;   
+ }
+ .card {
+     perspective: 1000px;
+ }
+
+ #prgsec{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+ }
+ #prgsec1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+ }
+ #prgsec2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+ }
+
+ .flip-card{
+    width: 20%;
+    padding: 10px;
+ }
+
+ .flip-card-inner {
+     width: 100%;
+     height: 300px;
+     transition: transform 1s;
+     transform-style: preserve-3d;
+     position: relative;
+ }
+
+ .flip-card:hover .flip-card-inner {
+     transform: rotateY(180deg);
+ }
+
+ .flip-card-front,
+ .flip-card-back {
+     position: absolute;
+     width: 100%;
+     height: 100%;
+     backface-visibility: hidden;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     /* border-radius: 10%; */
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 1);
+ }
+
+ .flip-card-front {
+     /* background-color: #007bff; */
+     color: white;
+ }
+
+ .flip-card-back {
+     /* background-color: #28a745; */
+     color: white;
+     transform: rotateY(180deg);
+ }
+.zigzag-aca{
+    padding: 0;
+    margin: 0;
+    height: 80px;
+}
+ /* responsive */
+ @media (max-width: 500px) {
+    .Academics{
+        width: 90%;
+        height: 130px;
+    }
+    #prgsec1, #prgsec2,#prgsec{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .flip-card{
+        width: 75%;
+    }
+    .zigzag-aca > svg{
+        height: 30px;
+        width: 100%;
+    }
+ }
